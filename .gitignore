@@ -13,3 +13,5 @@ backend/.env
 
 # OS
 .DS_Store
+backend/crm_hcp.db
+backend/.env
